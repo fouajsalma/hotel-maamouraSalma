@@ -59,19 +59,19 @@ export default function Gallery({ translations, currentLang }) {
   const [lightboxIndex, setLightboxIndex] = useState(null);
 
   const galleryItems = [
-    { id: 1, category: 'hotel', title: 'Patio Central avec Fontaine', url: "/images/Hotele/hot1.jpg" },
-    { id: 2, category: 'rooms', title: 'Suite Familiale - Salon Privé', url: "https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&q=80&w=1200" },
-    { id: 3, category: 'wellness', title: 'Hammam Traditionnel Marocain', url: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80&w=1200" },
-    { id: 4, category: 'hotel', title: 'Zellige & Architecture', url: "/images/Hotele/hot2.jpg" },
-    { id: 5, category: 'rooms', title: 'Suite Royale - Chambre', url: "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&q=80&w=1200" },
-    { id: 6, category: 'hotel', title: 'Jardin & Patio', url: "/images/Hotele/hot3.jpg" },
-    { id: 7, category: 'hotel', title: 'Entrée & Réception', url: "/images/Hotele/hot4.jpg" },
-    { id: 10, category: 'hotel', title: 'Entrée & Réception', url: "/images/Hotele/hot5.jpg" },
-        { id: 11, category: 'hotel', title: 'Entrée & Réception', url: "/images/Hotele/hot6.jpg" },
+    
+    { id: 2, category: 'hotel', title: 'Elegant Interior of Traditional Moroccan Riad', url: 'https://images.pexels.com/photos/29125650/pexels-photo-29125650.jpeg?auto=compress&cs=tinysrgb&w=1200' },
+    { id: 3, category: 'hotel', title: 'Elegant Moroccan Riad Interior with Fountain', url: 'https://images.pexels.com/photos/30257102/pexels-photo-30257102.jpeg?auto=compress&cs=tinysrgb&w=1200' },
+   
+    { id: 7, category: 'hotel', title: 'Traditional Moroccan Restaurant in Marrakesh', url: 'https://images.pexels.com/photos/18320911/pexels-photo-18320911.jpeg?auto=compress&cs=tinysrgb&w=1200' },
+    { id: 8, category: 'hotel', title: 'Traditional Moroccan Riad Courtyard Interior', url: 'https://images.pexels.com/photos/30130842/pexels-photo-30130842.jpeg?auto=compress&cs=tinysrgb&w=1200' },
+    { id: 9, category: 'hotel', title: 'Marrakesh Panorama from a Rooftop Terrace', url: 'https://images.pexels.com/photos/8571081/pexels-photo-8571081.jpeg?auto=compress&cs=tinysrgb&w=1200' },
 
+    { id: 11, category: 'hotel', title: 'Elegant Moroccan Interior with Arched Design', url: 'https://images.pexels.com/photos/30374210/pexels-photo-30374210.jpeg?auto=compress&cs=tinysrgb&w=1200' },
+    { id: 12, category: 'wellness', title: 'Traditional Moroccan Hammam with Oils', url: 'https://images.pexels.com/photos/33279021/pexels-photo-33279021.jpeg?auto=compress&cs=tinysrgb&w=1200' },
 
-    { id: 8, category: 'rooms', title: 'Chambre Double - Vue Patio', url: "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=1200" },
-    { id: 9, category: 'wellness', title: 'Salon de Détente', url: "https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&q=80&w=1200" },
+    { id: 14, category: 'hotel', title: 'Charming Moroccan Riad Courtyard with Pool', url: 'https://images.pexels.com/photos/34332420/pexels-photo-34332420.jpeg?auto=compress&cs=tinysrgb&w=1200' },
+    { id: 15, category: 'hotel', title: 'Moroccan Courtyard with Pool Oasis', url: 'https://images.pexels.com/photos/36214171/pexels-photo-36214171.jpeg?auto=compress&cs=tinysrgb&w=1200' },
   ];
 
   const filtered = activeFilter === 'all'
@@ -168,6 +168,7 @@ export default function Gallery({ translations, currentLang }) {
                   >
                     <div className={styles.imageWrap} onClick={() => openLightbox(currentItem.id)}>
                       <img src={currentItem.url} alt={currentItem.title} className={styles.image} />
+                      <div className={styles.superimpose} />
                       <div className={styles.imageOverlay}>
                         <Maximize2 size={22} className={styles.zoomIcon} />
                       </div>

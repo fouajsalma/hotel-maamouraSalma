@@ -81,6 +81,10 @@
   gap: 30px;
 }
 
+.gridItem {
+  height: 100%;
+}
+
 /* Service Card styling */
 .card {
   background: var(--bg-card);
@@ -94,6 +98,7 @@
   text-align: center;
   position: relative;
   overflow: hidden;
+  height: 100%;
 }
 
 .card::before {

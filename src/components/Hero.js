@@ -44,7 +44,19 @@ export default function Hero({ translations, currentLang, selectedRoom }) {
   return (
     <ScrollReveal duration={1}>
       <header id="home" className={styles.hero}>
-        {/* Background Image is applied via CSS background-url */}
+        <div className={styles.videoWrap}>
+          <video
+            className={styles.video}
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            poster="/images/lhotel.png"
+          >
+            <source src="/videos/uxury.mp4" type="video/mp4" />
+          </video>
+        </div>
         <div className={styles.overlay}></div>
 
         {/* Hero Content */}

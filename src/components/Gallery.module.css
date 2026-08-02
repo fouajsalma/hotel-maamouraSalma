@@ -128,7 +128,9 @@
 .imageWrap { position: relative; width: 100%; aspect-ratio: 16/9; overflow: hidden; cursor: pointer; }
 .image { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.7s cubic-bezier(0.25,1,0.5,1); }
 .imageWrap:hover .image { transform: scale(1.06); }
-.imageOverlay { position: absolute; inset: 0; background: rgba(23,33,47,0); display: flex; justify-content: center; align-items: center; transition: background 0.4s ease; }
+.superimpose { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(178,127,36,0.12) 0%, rgba(12,108,66,0.08) 50%, rgba(178,127,36,0.12) 100%); mix-blend-mode: overlay; pointer-events: none; z-index: 1; }
+.superimpose::after { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(45deg, transparent, transparent 8px, rgba(178,127,36,0.04) 8px, rgba(178,127,36,0.04) 9px); pointer-events: none; }
+.imageOverlay { position: absolute; inset: 0; background: rgba(23,33,47,0); display: flex; justify-content: center; align-items: center; transition: background 0.4s ease; z-index: 2; }
 .imageWrap:hover .imageOverlay { background: rgba(23,33,47,0.3); }
 .zoomIcon { color: var(--primary-gold); opacity: 0; transform: scale(0.6); transition: all 0.4s cubic-bezier(0.175,0.885,0.32,1.275); }
 .imageWrap:hover .zoomIcon { opacity: 1; transform: scale(1); }

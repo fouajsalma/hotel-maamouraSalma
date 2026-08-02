@@ -2,9 +2,9 @@
 .roomsSection {
   background-color: transparent;
   max-width: var(--max-width);
-  margin: 180px auto 0 auto;
+  margin: 50px auto 0 auto;
   width: 100%;
-  padding: 0 20px;
+  padding: 0 3px;
 }
 
 /* Section Header */

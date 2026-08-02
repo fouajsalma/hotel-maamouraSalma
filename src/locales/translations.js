@@ -1,4 +1,4 @@
-export const translations = {
+﻿export const translations = {
   fr: {
     nav: {
       home: "Accueil",
@@ -51,17 +51,30 @@ export const translations = {
       ],
       storyBtn: "Découvrir notre histoire",
       valuesTitle: "Nos Valeurs",
+      valuesBadge: "Notre Engagement, Votre Expérience",
+      valuesHeading1: "L'Art de l'Hospitalité",
+      valuesHeading2: "Marocaine",
+      valuesSubtitle: "Des valeurs profondes qui guident chacune de nos attentions pour offrir une expérience d'exception au cœur de Casablanca.",
       values: [
-        { title: "Authenticité", desc: "Une décoration inspirée du patrimoine marocain et de l'art traditionnel." },
-        { title: "Excellence", desc: "Un service personnalisé et une attention particulière à chaque détail." },
-        { title: "Hospitalité", desc: "Un accueil chaleureux pour que chaque visiteur se sente comme chez lui." }
+        { title: "Authenticité", desc: "Un décor marocain authentique et un patrimoine préservé avec passion." },
+        { title: "Excellence", desc: "Un service raffiné et une attention particulière portée à chaque détail." },
+        { title: "Hospitalité", desc: "L'art de recevoir à la marocaine, chaleureux et sincère." },
+        { title: "Tradition", desc: "Une élégance intemporelle héritée de la richesse de notre patrimoine." }
       ],
       stats: [
-        { target: 5000, isPlus: true, suffix: "", label: "Voyageurs satisfaits" },
-        { target: 60, isPlus: false, suffix: "", label: "Chambres élégantes" },
-        { target: 3, isPlus: false, suffix: "étoiles", label: "Hôtel" },
-        { target: 24, isPlus: false, suffix: "/7", label: "Service disponible" }
+        { target: 25, isPlus: true, suffix: "", label: "Années d'excellence" },
+        { target: 60, isPlus: false, suffix: "", label: "Suites & Chambres" },
+        { target: 5000, isPlus: true, suffix: "", label: "Clients satisfaits" },
+        { target: 24, isPlus: false, suffix: "/7", label: "Service Concierge" }
       ],
+      engagementsTitle: "Nos Engagements",
+      miniFeatures: [
+        { title: "Authenticité", desc: "Un héritage marocain préservé avec passion." },
+        { title: "Excellence", desc: "Un service personnalisé à chaque instant." },
+        { title: "Hospitalité", desc: "L'art de recevoir à la marocaine." },
+        { title: "Tradition", desc: "Une élégance intemporelle d'un lieu d'exception." }
+      ],
+      valuesTitle2: "Nos Services",
       info: {
         title: "Informations",
         items: [
@@ -110,7 +123,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/double/image.png",
+              image: "/simple/101.png",
               amenities: ["Lit simple", "Salle de bain privée", "Climatisation", "Vue patio"]
             },
             {
@@ -119,7 +132,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/double/image1.png",
+              image: "/simple/102.png",
               amenities: ["Lit simple", "Salle de bain privée", "Climatisation", "Vue patio"]
             },
             {
@@ -128,7 +141,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/zalige2.jpg",
+              image: "/simple/S1.png",
               amenities: ["Lit simple", "Salle de bain privée", "Climatisation", "Vue jardin"]
             },
             {
@@ -137,7 +150,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/lhotel.png",
+              image:"/simple/S2.png",
               amenities: ["Lit simple", "Salle de bain privée", "Climatisation", "Vue patio"]
             },
             {
@@ -146,7 +159,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/p2.png",
+              image: "/simple/image copy.png",
               amenities: ["Lit simple", "Salle de bain privée", "Climatisation", "Vue jardin"]
             },
             {
@@ -155,7 +168,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/zalige2.jpg",
+              image: "/simple/image.png",
               amenities: ["Lit simple", "Salle de bain privée", "Climatisation", "Vue patio"]
             }
           ]
@@ -171,7 +184,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/p2.png",
+              image: "/images/double/doubl2.png",
               amenities: ["Lit Queen Size", "Salle de bain en marbre", "Climatisation", "Balcon privé"]
             },
             {
@@ -180,7 +193,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/zalige2.jpg",
+              image: "/images/double/3.png",
               amenities: ["Lit Queen Size", "Salle de bain en marbre", "Climatisation", "Balcon privé"]
             },
             {
@@ -189,7 +202,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/lhotel.png",
+              image: "/images/double/4.png",
               amenities: ["Lit Queen Size", "Salle de bain en marbre", "Climatisation", "Vue jardin"]
             },
             {
@@ -198,7 +211,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/p2.png",
+              image: "/images/double/77.png",
               amenities: ["Lit Queen Size", "Salle de bain en marbre", "Climatisation", "Balcon privé"]
             },
             {
@@ -207,7 +220,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/zalige2.jpg",
+              image: "/images/double/&.png",
               amenities: ["Lit Queen Size", "Salle de bain en marbre", "Climatisation", "Vue jardin"]
             },
             {
@@ -216,7 +229,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/lhotel.png",
+              image: "/images/double/9.png",
               amenities: ["Lit Queen Size", "Salle de bain en marbre", "Climatisation", "Balcon privé"]
             }
           ]
@@ -232,7 +245,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/familia/image.png",
+              image: "/images/double/fm2.png",
               amenities: ["2 chambres", "Salon privé", "2 salles de bain", "Terrasse", "Service concierge"]
             },
             {
@@ -241,7 +254,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/familia/image1.png",
+              image: "/images/double/fam.png",
               amenities: ["2 chambres", "Salon privé", "2 salles de bain", "Terrasse", "Service concierge"]
             },
             {
@@ -250,7 +263,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/familia/f4.jpeg",
+              image: "/images/double/fm3.png",
               amenities: ["2 chambres", "Salon privé", "2 salles de bain", "Terrasse", "Service concierge"]
             },
             {
@@ -259,7 +272,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/familia/image3.png",
+              image: "/images/double/fm4.png",
               amenities: ["2 chambres", "Salon privé", "2 salles de bain", "Terrasse", "Service concierge"]
             },
             
@@ -363,18 +376,32 @@ export const translations = {
       ],
       storyBtn: "Discover our story",
       valuesTitle: "Our Values",
+      valuesBadge: "Our Commitment, Your Experience",
+      valuesHeading1: "The Art of Hospitality",
+      valuesHeading2: "Moroccan",
+      valuesSubtitle: "Deep-rooted values that guide every one of our attentions to offer an exceptional experience in the heart of Casablanca.",
       values: [
-        { title: "Authenticity", desc: "A decor inspired by Moroccan heritage and traditional art." },
-        { title: "Excellence", desc: "Personalized service with special attention to every detail." },
-        { title: "Hospitality", desc: "A warm welcome so every guest feels at home." }
+        { title: "Authenticity", desc: "An authentic Moroccan decor and a heritage preserved with passion." },
+        { title: "Excellence", desc: "Refined service with special attention to every detail." },
+        { title: "Hospitality", desc: "The art of receiving the Moroccan way, warm and sincere." },
+        { title: "Tradition", desc: "Timeless elegance inherited from the richness of our heritage." }
       ],
       stats: [
-        { target: 5000, isPlus: true, suffix: "", label: "Satisfied travelers" },
-        { target: 60, isPlus: false, suffix: "", label: "Elegant rooms" },
-        { target: 3, isPlus: false, suffix: "stars", label: "Hotel" },
-        { target: 24, isPlus: false, suffix: "/7", label: "Service available" }
+        { target: 25, isPlus: true, suffix: "", label: "Years of excellence" },
+        { target: 60, isPlus: false, suffix: "", label: "Suites & Rooms" },
+        { target: 5000, isPlus: true, suffix: "", label: "Satisfied guests" },
+        { target: 24, isPlus: false, suffix: "/7", label: "Concierge service" }
       ],
+      engagementsTitle: "Our Commitments",
+      miniFeatures: [
+        { title: "Authenticity", desc: "A Moroccan heritage preserved with passion." },
+        { title: "Excellence", desc: "Personalized service at every moment." },
+        { title: "Hospitality", desc: "The art of receiving the Moroccan way." },
+        { title: "Tradition", desc: "Timeless elegance of an exceptional place." }
+      ],
+      valuesTitle2: "Our Services",
       info: {
+        
         title: "Information",
         items: [
           "Check-in: 12:00 PM – 11:59 PM",
@@ -422,7 +449,7 @@ export const translations = {
               price: "€120",
               capacity: 1,
               area: 18,
-              image: "/images/lhotel.png",
+              image: "/simple/101.png",
               amenities: ["Single bed", "Private bathroom", "Air conditioning", "Patio view"]
             },
             {
@@ -431,7 +458,7 @@ export const translations = {
               price: "€120",
               capacity: 1,
               area: 18,
-              image: "/images/p2.png",
+              image: "/simple/102.png",
               amenities: ["Single bed", "Private bathroom", "Air conditioning", "Patio view"]
             },
             {
@@ -440,7 +467,7 @@ export const translations = {
               price: "€120",
               capacity: 1,
               area: 18,
-              image: "/images/zalige2.jpg",
+              image: "/simple/S1.png",
               amenities: ["Single bed", "Private bathroom", "Air conditioning", "Garden view"]
             },
             {
@@ -449,7 +476,7 @@ export const translations = {
               price: "€120",
               capacity: 1,
               area: 18,
-              image: "/images/lhotel.png",
+              image: "/simple/S2.png",
               amenities: ["Single bed", "Private bathroom", "Air conditioning", "Patio view"]
             },
             {
@@ -458,7 +485,7 @@ export const translations = {
               price: "€120",
               capacity: 1,
               area: 18,
-              image: "/images/p2.png",
+              image: "/simple/image copy.png",
               amenities: ["Single bed", "Private bathroom", "Air conditioning", "Garden view"]
             },
             {
@@ -467,7 +494,7 @@ export const translations = {
               price: "€120",
               capacity: 1,
               area: 18,
-              image: "/images/zalige2.jpg",
+              image: "/simple/image.png",
               amenities: ["Single bed", "Private bathroom", "Air conditioning", "Patio view"]
             }
           ]
@@ -483,7 +510,7 @@ export const translations = {
               price: "€180",
               capacity: 2,
               area: 28,
-              image: "/images/p2.png",
+              image: "/images/double/doubl2.png",
               amenities: ["Queen size bed", "Marble bathroom", "Air conditioning", "Private balcony"]
             },
             {
@@ -492,7 +519,7 @@ export const translations = {
               price: "€180",
               capacity: 2,
               area: 28,
-              image: "/images/zalige2.jpg",
+              image: "/images/double/3.png",
               amenities: ["Queen size bed", "Marble bathroom", "Air conditioning", "Private balcony"]
             },
             {
@@ -501,7 +528,7 @@ export const translations = {
               price: "€180",
               capacity: 2,
               area: 28,
-              image: "/images/lhotel.png",
+              image: "/images/double/4.png",
               amenities: ["Queen size bed", "Marble bathroom", "Air conditioning", "Garden view"]
             },
             {
@@ -510,7 +537,7 @@ export const translations = {
               price: "€180",
               capacity: 2,
               area: 28,
-              image: "/images/p2.png",
+              image: "/images/double/77.png",
               amenities: ["Queen size bed", "Marble bathroom", "Air conditioning", "Private balcony"]
             },
             {
@@ -519,7 +546,7 @@ export const translations = {
               price: "€180",
               capacity: 2,
               area: 28,
-              image: "/images/zalige2.jpg",
+              image: "/images/double/&.png",
               amenities: ["Queen size bed", "Marble bathroom", "Air conditioning", "Garden view"]
             },
             {
@@ -528,7 +555,7 @@ export const translations = {
               price: "€180",
               capacity: 2,
               area: 28,
-              image: "/images/lhotel.png",
+              image: "/images/double/9.png",
               amenities: ["Queen size bed", "Marble bathroom", "Air conditioning", "Private balcony"]
             }
           ]
@@ -544,7 +571,7 @@ export const translations = {
               price: "€320",
               capacity: 4,
               area: 50,
-              image: "/images/zalige2.jpg",
+              image: "/images/double/fm2.png",
               amenities: ["2 bedrooms", "Private lounge", "2 bathrooms", "Terrace", "Concierge service"]
             },
             {
@@ -553,7 +580,7 @@ export const translations = {
               price: "€320",
               capacity: 4,
               area: 50,
-              image: "/images/lhotel.png",
+              image: "/images/double/fam.png",
               amenities: ["2 bedrooms", "Private lounge", "2 bathrooms", "Terrace", "Concierge service"]
             },
             {
@@ -562,7 +589,7 @@ export const translations = {
               price: "€320",
               capacity: 4,
               area: 50,
-              image: "/images/p2.png",
+              image: "/images/double/fm3.png",
               amenities: ["2 bedrooms", "Private lounge", "2 bathrooms", "Terrace", "Concierge service"]
             },
             {
@@ -571,7 +598,7 @@ export const translations = {
               price: "€320",
               capacity: 4,
               area: 50,
-              image: "/images/zalige2.jpg",
+              image: "/images/double/fm4.png",
               amenities: ["2 bedrooms", "Private lounge", "2 bathrooms", "Terrace", "Concierge service"]
             },
             {
@@ -580,7 +607,7 @@ export const translations = {
               price: "€320",
               capacity: 4,
               area: 50,
-              image: "/images/lhotel.png",
+              image: "/images/familia/image.png",
               amenities: ["2 bedrooms", "Private lounge", "2 bathrooms", "Terrace", "Concierge service"]
             },
             {
@@ -589,7 +616,7 @@ export const translations = {
               price: "€320",
               capacity: 4,
               area: 50,
-              image: "/images/p2.png",
+              image: "/images/familia/image1.png",
               amenities: ["2 bedrooms", "Private lounge", "2 bathrooms", "Terrace", "Concierge service"]
             }
           ]
@@ -692,17 +719,30 @@ export const translations = {
       ],
       storyBtn: "اكتشف قصتنا",
       valuesTitle: "قيمنا",
+      valuesBadge: "التزامنا، تجربتكم",
+      valuesHeading1: "فن الضيافة",
+      valuesHeading2: "المغربية",
+      valuesSubtitle: "قيم عميقة ترشد كل اهتماماتنا لنقدم تجربة استثنائية في قلب الدار البيضاء.",
       values: [
-        { title: "الأصالة", desc: "ديكور مستوحى من التراث المغربي والفن التقليدي." },
-        { title: "التميز", desc: "خدمة شخصية واهتمام خاص بكل التفاصيل." },
-        { title: "الضيافة", desc: "استقبال دافئ ليشعر كل زائر وكأنه في منزله." }
+        { title: "الأصالة", desc: "ديكور مغربي أصيل وتراث محفوظ بشغف." },
+        { title: "التميز", desc: "خدمة راقية واهتمام خاص بكل التفاصيل." },
+        { title: "الضيافة", desc: "فن الاستقبال على الطريقة المغربية، دافئ وصادق." },
+        { title: "التقاليد", desc: "أناقة خالدة وارثة من ثراء تراثنا." }
       ],
       stats: [
-        { target: 5000, isPlus: true, suffix: "", label: "مسافر راضٍ" },
-        { target: 60, isPlus: false, suffix: "", label: "غرفة راقية" },
-        { target: 3, isPlus: false, suffix: "نجوم", label: "فندق" },
-        { target: 24, isPlus: false, suffix: "/7", label: "خدمة متوفرة" }
+        { target: 25, isPlus: true, suffix: "", label: "سنوات من التميز" },
+        { target: 60, isPlus: false, suffix: "", label: "جناح وغرفة" },
+        { target: 5000, isPlus: true, suffix: "", label: "عميل راضٍ" },
+        { target: 24, isPlus: false, suffix: "/7", label: "خدمة الكونسيرج" }
       ],
+      engagementsTitle: "التزاماتنا",
+      miniFeatures: [
+        { title: "الأصالة", desc: "إرث مغربي محفوظ بشغف." },
+        { title: "التميز", desc: "خدمة شخصية في كل لحظة." },
+        { title: "الضيافة", desc: "فن الاستقبال على الطريقة المغربية." },
+        { title: "التقاليد", desc: "أناقة خالدة لمكان استثنائي." }
+      ],
+      valuesTitle2: "خدماتنا",
       info: {
         title: "معلومات",
         items: [
@@ -751,7 +791,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/lhotel.png",
+              image: "/simple/101.png",
               amenities: ["سرير مفرد", "حمام خاص", "تكييف", "إطلالة على البهو"]
             },
             {
@@ -760,7 +800,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/p2.png",
+              image: "/simple/102.png",
               amenities: ["سرير مفرد", "حمام خاص", "تكييف", "إطلالة على البهو"]
             },
             {
@@ -769,7 +809,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/zalige2.jpg",
+              image: "/simple/S1.png",
               amenities: ["سرير مفرد", "حمام خاص", "تكييف", "إطلالة على الحديقة"]
             },
             {
@@ -778,7 +818,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/lhotel.png",
+              image: "/simple/S2.png",
               amenities: ["سرير مفرد", "حمام خاص", "تكييف", "إطلالة على البهو"]
             },
             {
@@ -787,7 +827,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/p2.png",
+              image: "/simple/image copy.png",
               amenities: ["سرير مفرد", "حمام خاص", "تكييف", "إطلالة على الحديقة"]
             },
             {
@@ -796,7 +836,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/zalige2.jpg",
+              image: "/simple/image.png",
               amenities: ["سرير مفرد", "حمام خاص", "تكييف", "إطلالة على البهو"]
             }
           ]
@@ -812,7 +852,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/p2.png",
+              image: "/images/double/doubl2.png",
               amenities: ["سرير كوين", "حمام رخامي", "تكييف", "شرفة خاصة"]
             },
             {
@@ -821,7 +861,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/zalige2.jpg",
+              image: "/images/double/3.png",
               amenities: ["سرير كوين", "حمام رخامي", "تكييف", "شرفة خاصة"]
             },
             {
@@ -830,7 +870,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/lhotel.png",
+              image: "/images/double/4.png",
               amenities: ["سرير كوين", "حمام رخامي", "تكييف", "إطلالة على الحديقة"]
             },
             {
@@ -839,7 +879,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/p2.png",
+              image: "/images/double/77.png",
               amenities: ["سرير كوين", "حمام رخامي", "تكييف", "شرفة خاصة"]
             },
             {
@@ -848,7 +888,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/zalige2.jpg",
+              image: "/images/double/&.png",
               amenities: ["سرير كوين", "حمام رخامي", "تكييف", "إطلالة على الحديقة"]
             },
             {
@@ -857,7 +897,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/lhotel.png",
+              image: "/images/double/9.png",
               amenities: ["سرير كوين", "حمام رخامي", "تكييف", "شرفة خاصة"]
             }
           ]
@@ -873,7 +913,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/zalige2.jpg",
+              image: "/images/double/fm2.png",
               amenities: ["غرفتان", "صالون خاص", "حمامين", "شرفة", "خدمة كونسيرج"]
             },
             {
@@ -882,7 +922,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/lhotel.png",
+              image: "/images/double/fam.png",
               amenities: ["غرفتان", "صالون خاص", "حمامين", "شرفة", "خدمة كونسيرج"]
             },
             {
@@ -891,7 +931,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/p2.png",
+              image: "/images/double/fm3.png",
               amenities: ["غرفتان", "صالون خاص", "حمامين", "شرفة", "خدمة كونسيرج"]
             },
             {
@@ -900,7 +940,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/zalige2.jpg",
+              image: "/images/double/fm4.png",
               amenities: ["غرفتان", "صالون خاص", "حمامين", "شرفة", "خدمة كونسيرج"]
             },
             {
@@ -909,7 +949,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/lhotel.png",
+              image: "/images/familia/image.png",
               amenities: ["غرفتان", "صالون خاص", "حمامين", "شرفة", "خدمة كونسيرج"]
             },
             {
@@ -918,7 +958,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/p2.png",
+              image: "/images/familia/image1.png",
               amenities: ["غرفتان", "صالون خاص", "حمامين", "شرفة", "خدمة كونسيرج"]
             }
           ]
@@ -1021,17 +1061,30 @@ export const translations = {
       ],
       storyBtn: "Descubrir nuestra historia",
       valuesTitle: "Nuestros Valores",
+      valuesBadge: "Nuestro Compromiso, Su Experiencia",
+      valuesHeading1: "El Arte de la Hospitalidad",
+      valuesHeading2: "Marroquí",
+      valuesSubtitle: "Valores profundos que guían cada una de nuestras atenciones para ofrecer una experiencia excepcional en el corazón de Casablanca.",
       values: [
-        { title: "Autenticidad", desc: "Una decoración inspirada en el patrimonio marroquí y el arte tradicional." },
-        { title: "Excelencia", desc: "Un servicio personalizado y una atención especial a cada detalle." },
-        { title: "Hospitalidad", desc: "Una cálida bienvenida para que cada huésped se sienta como en casa." }
+        { title: "Autenticidad", desc: "Una decoración marroquí auténtica y un patrimonio preservado con pasión." },
+        { title: "Excelencia", desc: "Un servicio refinado con una atención especial a cada detalle." },
+        { title: "Hospitalidad", desc: "El arte de recibir a la marroquí, cálido y sincero." },
+        { title: "Tradición", desc: "Una elegancia intemporal heredada de la riqueza de nuestro patrimonio." }
       ],
       stats: [
-        { target: 5000, isPlus: true, suffix: "", label: "Viajeros satisfechos" },
-        { target: 60, isPlus: false, suffix: "", label: "Habitaciones elegantes" },
-        { target: 3, isPlus: false, suffix: "estrellas", label: "Hotel" },
-        { target: 24, isPlus: false, suffix: "/7", label: "Servicio disponible" }
+        { target: 25, isPlus: true, suffix: "", label: "Años de excelencia" },
+        { target: 60, isPlus: false, suffix: "", label: "Suites y habitaciones" },
+        { target: 5000, isPlus: true, suffix: "", label: "Clientes satisfechos" },
+        { target: 24, isPlus: false, suffix: "/7", label: "Servicio de conserjería" }
       ],
+      engagementsTitle: "Nuestros Compromisos",
+      miniFeatures: [
+        { title: "Autenticidad", desc: "Un patrimonio marroquí preservado con pasión." },
+        { title: "Excelencia", desc: "Un servicio personalizado en cada momento." },
+        { title: "Hospitalidad", desc: "El arte de recibir a la marroquí." },
+        { title: "Tradición", desc: "Una elegancia intemporal de un lugar excepcional." }
+      ],
+      valuesTitle2: "Nuestros Servicios",
       info: {
         title: "Información",
         items: [
@@ -1080,7 +1133,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/lhotel.png",
+              image: "/simple/101.png",
               amenities: ["Cama individual", "Baño privado", "Aire acondicionado", "Vista al patio"]
             },
             {
@@ -1089,7 +1142,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/p2.png",
+              image: "/simple/102.png",
               amenities: ["Cama individual", "Baño privado", "Aire acondicionado", "Vista al patio"]
             },
             {
@@ -1098,7 +1151,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/zalige2.jpg",
+              image: "/simple/S1.png",
               amenities: ["Cama individual", "Baño privado", "Aire acondicionado", "Vista al jardín"]
             },
             {
@@ -1107,7 +1160,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/lhotel.png",
+              image: "/simple/S2.png",
               amenities: ["Cama individual", "Baño privado", "Aire acondicionado", "Vista al patio"]
             },
             {
@@ -1116,7 +1169,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/p2.png",
+              image: "/simple/image copy.png",
               amenities: ["Cama individual", "Baño privado", "Aire acondicionado", "Vista al jardín"]
             },
             {
@@ -1125,7 +1178,7 @@ export const translations = {
               price: "120€",
               capacity: 1,
               area: 18,
-              image: "/images/zalige2.jpg",
+              image: "/simple/image.png",
               amenities: ["Cama individual", "Baño privado", "Aire acondicionado", "Vista al patio"]
             }
           ]
@@ -1141,7 +1194,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/p2.png",
+              image: "/images/double/doubl2.png",
               amenities: ["Cama Queen Size", "Baño de mármol", "Aire acondicionado", "Balcón privado"]
             },
             {
@@ -1150,7 +1203,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/zalige2.jpg",
+              image: "/images/double/3.png",
               amenities: ["Cama Queen Size", "Baño de mármol", "Aire acondicionado", "Balcón privado"]
             },
             {
@@ -1159,7 +1212,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/lhotel.png",
+              image: "/images/double/4.png",
               amenities: ["Cama Queen Size", "Baño de mármol", "Aire acondicionado", "Vista al jardín"]
             },
             {
@@ -1168,7 +1221,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/p2.png",
+              image: "/images/double/77.png",
               amenities: ["Cama Queen Size", "Baño de mármol", "Aire acondicionado", "Balcón privado"]
             },
             {
@@ -1177,7 +1230,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/zalige2.jpg",
+              image: "/images/double/&.png",
               amenities: ["Cama Queen Size", "Baño de mármol", "Aire acondicionado", "Vista al jardín"]
             },
             {
@@ -1186,7 +1239,7 @@ export const translations = {
               price: "180€",
               capacity: 2,
               area: 28,
-              image: "/images/lhotel.png",
+              image: "/images/double/9.png",
               amenities: ["Cama Queen Size", "Baño de mármol", "Aire acondicionado", "Balcón privado"]
             }
           ]
@@ -1202,7 +1255,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/zalige2.jpg",
+              image: "/images/double/fm2.png",
               amenities: ["2 dormitorios", "Sala privada", "2 baños", "Terraza", "Servicio de concierge"]
             },
             {
@@ -1211,7 +1264,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/lhotel.png",
+              image: "/images/double/fam.png",
               amenities: ["2 dormitorios", "Sala privada", "2 baños", "Terraza", "Servicio de concierge"]
             },
             {
@@ -1220,7 +1273,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/p2.png",
+              image: "/images/double/fm3.png",
               amenities: ["2 dormitorios", "Sala privada", "2 baños", "Terraza", "Servicio de concierge"]
             },
             {
@@ -1229,7 +1282,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/zalige2.jpg",
+              image: "/images/double/fm4.png",
               amenities: ["2 dormitorios", "Sala privada", "2 baños", "Terraza", "Servicio de concierge"]
             },
             {
@@ -1238,7 +1291,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/lhotel.png",
+              image: "/images/familia/image.png",
               amenities: ["2 dormitorios", "Sala privada", "2 baños", "Terraza", "Servicio de concierge"]
             },
             {
@@ -1247,7 +1300,7 @@ export const translations = {
               price: "320€",
               capacity: 4,
               area: 50,
-              image: "/images/p2.png",
+              image: "/images/familia/image1.png",
               amenities: ["2 dormitorios", "Sala privada", "2 baños", "Terraza", "Servicio de concierge"]
             }
           ]

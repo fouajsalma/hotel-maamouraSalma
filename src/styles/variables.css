@@ -39,6 +39,7 @@
   /* Typography */
   --font-serif: 'Playfair Display', serif;
   --font-sans: 'Montserrat', sans-serif;
+  --font-inter: 'Inter', sans-serif;
 
   /* Layout specs */
   --max-width: 1400px;

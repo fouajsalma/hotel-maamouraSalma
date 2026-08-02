@@ -2,11 +2,12 @@
 
 import React, { useState, useEffect, useRef } from 'react';
 import {
-  Heart, Gem, HandHeart, ChevronRight,
-  Users, Building2, Star, Clock,
-  Wifi, ShieldCheck,
+  ChevronRight,
+  Star, Users, Clock,
+  ShieldCheck,
   Snowflake, Tv, Bath, AlarmClock,
-  MapPin, Sparkles, BedDouble, Smile
+  MapPin, Sparkles, BedDouble, Smile,
+  Flower2, Gem, HandHeart, TreePalm
 } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
 import styles from './About.module.css';
@@ -96,14 +97,11 @@ function AnimatedCounter({ target, suffix = '', isPlus = false, isInline = false
 }
 
 const storyIcons = [MapPin, Sparkles, BedDouble, Smile];
-const valueIcons = [Heart, Gem, HandHeart];
-const statIcons = [Users, Building2, Star, Clock];
+const statIcons = [Star, Flower2, Users, Clock];
+const featureIcons = [Flower2, Gem, HandHeart, TreePalm];
 
 export default function About({ translations, currentLang }) {
   const t = translations[currentLang].about;
-  const tInfo = translations[currentLang].about.info;
-  const tEquipment = translations[currentLang].about.equipment;
-  const tRooms = translations[currentLang].about.roomsAmenities;
 
   return (
     <ScrollReveal>
@@ -154,96 +152,85 @@ export default function About({ translations, currentLang }) {
             </div>
           </div>
 
-          {/* Values */}
-          <div className={styles.valuesSection}>
-            <h3 className={styles.valuesTitle}>{t.valuesTitle}</h3>
-            <div className={styles.valuesGrid}>
-              {t.values.map((v, i) => {
-                const Icon = valueIcons[i];
-                return (
-                  <ScrollReveal key={i} delay={i * 0.12}>
-                    <div className={styles.valueCard}>
-                      <div className={styles.valueIconBox}>
-                        <Icon size={28} />
+        </div>
+
+        {/* Values - Two Column Layout */}
+        <div className={styles.valuesSection}>
+          <div className={styles.valuesInner}>
+            <ScrollReveal direction="left" duration={0.9} className={styles.valueImageCol}>
+    <div className={styles.valueImageWrapper}>
+      <img
+        src="/images/hoy.png"
+        alt="Hôtel Maamoura"
+        className={styles.aboutImg}
+        loading="lazy"
+      />
+
+      <div className={styles.glassCard}>
+        <span className={styles.glassNumber}>
+          {t.stats[0].target}+
+        </span>
+
+        <span className={styles.glassLabel}>
+          {t.stats[0].label}
+        </span>
+      </div>
+    </div>
+</ScrollReveal>
+
+            <div className={styles.contentCol}>
+              <div className={styles.valuesHeader}>
+                <span className={styles.valuesBadge}>{t.valuesBadge}</span>
+                <h3 className={styles.valuesTitle}>
+                  {t.valuesHeading1} <span className={styles.valuesTitleGold}>{t.valuesHeading2}</span>
+                </h3>
+                <p className={styles.valuesSubtitle}>{t.valuesSubtitle}</p>
+              </div>
+
+              <div className={styles.statsSection}>
+                {t.stats.map((stat, i) => {
+                  const Icon = statIcons[i];
+                  const isInline = stat.suffix === '/7';
+                  return (
+                    <ScrollReveal key={i} delay={i * 0.1} className={styles.revealItem}>
+                      <div className={styles.statCard}>
+                        <div className={styles.statIconRow}>
+                          <Icon size={18} />
+                        </div>
+                        <AnimatedCounter
+                          target={stat.target}
+                          isPlus={stat.isPlus}
+                          suffix={stat.suffix}
+                          isInline={isInline}
+                        />
+                        <span className={styles.statLabel}>{stat.label}</span>
                       </div>
-                      <h4 className={styles.valueCardTitle}>{v.title}</h4>
-                      <p className={styles.valueCardDesc}>{v.desc}</p>
-                    </div>
-                  </ScrollReveal>
-                );
-              })}
-            </div>
-          </div>
+                    </ScrollReveal>
+                  );
+                })}
+              </div>
 
-          {/* Stats */}
-          <div className={styles.statsSection}>
-            {t.stats.map((stat, i) => {
-              const Icon = statIcons[i];
-              const isInline = stat.suffix === '/7';
-              return (
-                <ScrollReveal key={i} delay={i * 0.1}>
-                  <div className={styles.statCard}>
-                    <div className={styles.statIconRow}>
-                      <Icon size={20} />
-                    </div>
-                    <AnimatedCounter
-                      target={stat.target}
-                      isPlus={stat.isPlus}
-                      suffix={stat.suffix}
-                      isInline={isInline}
-                    />
-                    <span className={styles.statLabel}>{stat.label}</span>
-                  </div>
-                </ScrollReveal>
-              );
-            })}
-          </div>
+              <div className={styles.engagementsDivider}>
+                <div className={styles.dividerLine} />
+                <div className={styles.dividerIcon}><Sparkles size={18} /></div>
+                <div className={styles.dividerLine} />
+              </div>
+              <h3 className={styles.engagementsTitle}>{t.engagementsTitle}</h3>
 
-          {/* Practical Info */}
-          <div className={styles.infoSection}>
-            <div className={styles.infoCard}>
-              <h4 className={styles.infoCardTitle}>
-                <Clock size={18} className={styles.infoCardIcon} />
-                {tInfo.title}
-              </h4>
-              <ul className={styles.infoList}>
-                {tInfo.items.map((item, i) => (
-                  <li key={i} className={styles.infoItem}>
-                    <span className={styles.infoDot} />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className={styles.infoCard}>
-              <h4 className={styles.infoCardTitle}>
-                <Wifi size={18} className={styles.infoCardIcon} />
-                {tEquipment.title}
-              </h4>
-              <ul className={styles.infoList}>
-                {tEquipment.items.map((item, i) => (
-                  <li key={i} className={styles.infoItem}>
-                    <span className={styles.infoDot} />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className={styles.infoCard}>
-              <h4 className={styles.infoCardTitle}>
-                <Building2 size={18} className={styles.infoCardIcon} />
-                {tRooms.title}
-              </h4>
-              <ul className={styles.infoList}>
-                {tRooms.items.map((item, i) => (
-                  <li key={i} className={styles.infoItem}>
-                    <span className={styles.infoDot} />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
+              <div className={styles.featuresRow}>
+                {t.miniFeatures.map((f, i) => {
+                  const Icon = featureIcons[i];
+                  return (
+                    <ScrollReveal key={i} delay={i * 0.1} className={styles.revealItem}>
+                      <div className={styles.featureItem}>
+                        <div className={styles.featureItemIcon}><Icon size={20} /></div>
+                        <h4 className={styles.featureItemTitle}>{f.title}</h4>
+                        <p className={styles.featureItemDesc}>{f.desc}</p>
+                      </div>
+                    </ScrollReveal>
+                  );
+                })}
+              </div>
             </div>
           </div>
         </div>

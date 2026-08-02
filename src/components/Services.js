@@ -30,7 +30,7 @@ export default function Services({ translations, currentLang }) {
 
           <div className={styles.grid}>
             {t.items.map((service, index) => (
-              <ScrollReveal key={index} delay={index * 0.15}>
+              <ScrollReveal key={index} delay={index * 0.15} className={styles.gridItem}>
                 <div className={styles.card}>
               <div className={styles.iconContainer}>
                 {icons[index]}

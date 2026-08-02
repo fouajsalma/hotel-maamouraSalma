@@ -48,7 +48,7 @@ export default function MusicPlayer({ currentLang }) {
         width: '0',
         videoId: 'jRuyMhUy_n8',
         playerVars: {
-          autoplay: 0,
+          autoplay: 1,
           controls: 0,
           disablekb: 1,
           fs: 0,
@@ -63,6 +63,7 @@ export default function MusicPlayer({ currentLang }) {
             if (isMounted) {
               event.target.setVolume(volume * 100);
               setPlayer(event.target);
+              event.target.playVideo();
             }
           },
           onStateChange: (event) => {
@@ -113,6 +114,21 @@ export default function MusicPlayer({ currentLang }) {
       player.setVolume(volume * 100);
     }
   }, [volume, player]);
+
+  useEffect(() => {
+    if (!player) return;
+    const startOnInteraction = () => {
+      if (player && !isPlaying) {
+        player.playVideo();
+      }
+    };
+    window.addEventListener('pointerdown', startOnInteraction);
+    window.addEventListener('keydown', startOnInteraction);
+    return () => {
+      window.removeEventListener('pointerdown', startOnInteraction);
+      window.removeEventListener('keydown', startOnInteraction);
+    };
+  }, [player, isPlaying]);
 
   const togglePlay = () => {
     if (!player) return;

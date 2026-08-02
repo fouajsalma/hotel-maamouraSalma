@@ -2,7 +2,7 @@
   position: relative;
   z-index: 10;
   width: 100%;
-  height: calc(100vh - 10px); /* Soustrait la hauteur de la navbar */
+  height: calc(100vh - 10px);
   min-height: 850px;
   display: flex;
   justify-content: center;
@@ -11,9 +11,40 @@
   text-align: center;
   padding: 0 20px;
   padding-bottom: 180px;
-  background: url('/images/lhotel.png') center center / cover no-repeat;
   background-color: #2a2418;
   margin-top: 0;
+}
+
+.videoWrap {
+  position: absolute;
+  top: -5%;
+  left: -5%;
+  width: 110%;
+  height: 110%;
+  z-index: 0;
+  animation: slowZoom 30s ease-in-out infinite alternate;
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@keyframes slowZoom {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  33% {
+    transform: scale(1.08) translate(-1%, -1%);
+  }
+  66% {
+    transform: scale(1.04) translate(1%, 0%);
+  }
+  100% {
+    transform: scale(1.1) translate(0%, -1%);
+  }
 }
 
 .bookingWrapper {
@@ -24,11 +55,6 @@
   width: min(100%, 1180px);
   padding: 0 20px;
   z-index: 3;
-}
-
-/* Hide video wrapper */
-.videoWrapper {
-  display: none;
 }
 
 /* Overlay for better text contrast */
